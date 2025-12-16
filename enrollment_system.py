@@ -1,4 +1,4 @@
-print("Enrollmet System")
+print("Updated Version of Enrollemnt System")
 
 name = input("Enter Full Name: ")
 address = input("Enter Address: ")
